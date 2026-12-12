@@ -1,0 +1,6 @@
+{
+  "name": "Build Your Empire",
+  "description": "A 2D top-down office management and business simulation game where you lead departments, manage employees, resolve workplace events, and apply Henri Fayol's 14 principles of management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
